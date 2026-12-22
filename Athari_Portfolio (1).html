@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Athari Hussein Ali, an Artificial Intelligence student interested in web design.">
+  <title>Athari Hussein Ali | Portfolio</title>
+  <style>
+    :root { --ink:#18343c; --accent:#47717a; --paper:#f4f7f7; --white:#fff; --muted:#637277; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Arial, sans-serif; background:var(--paper); color:var(--ink); line-height:1.7; }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:18px; padding:20px max(7%, calc((100% - 1050px)/2)); background:var(--white); }
+    .brand { font-weight:800; letter-spacing:2px; }
+    nav a { color:var(--ink); text-decoration:none; margin-left:18px; font-size:.92rem; }
+    .hero { background:var(--ink); color:white; padding:90px 7%; }
+    .hero-inner, main { max-width:950px; margin:auto; }
+    .eyebrow { color:#b8d0d2; text-transform:uppercase; letter-spacing:2px; font-size:.78rem; }
+    h1 { font-size:clamp(2.2rem, 6vw, 4rem); line-height:1.1; margin:14px 0; }
+    .hero p:last-child { color:#d3e0e1; max-width:600px; }
+    main { padding:36px 20px 60px; }
+    section { background:var(--white); padding:28px; margin-bottom:20px; border-radius:12px; }
+    h2 { font-size:1.2rem; margin-bottom:12px; color:var(--accent); }
+    .chips { display:flex; flex-wrap:wrap; gap:10px; }
+    .chips span { background:#e8eff0; border-radius:7px; padding:8px 14px; font-size:.95rem; }
+    .muted { color:var(--muted); }
+    a.email { color:var(--accent); overflow-wrap:anywhere; }
+    footer { text-align:center; padding:24px; color:var(--muted); font-size:.85rem; }
+    @media (max-width:600px) {
+      nav { align-items:flex-start; flex-direction:column; }
+      nav a { margin:0 14px 0 0; }
+      .hero { padding:65px 7%; }
+      section { padding:22px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="brand">ATHARI</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Personal Portfolio</p>
+      <h1>Athari Hussein Ali</h1>
+      <p>Second-Year Artificial Intelligence Student</p>
+      <p>Interested in web design and developing technical skills.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a second-year student in the Department of Artificial Intelligence
+      at the University of Mosul. I am interested in web design and continuously
+      developing my technical skills.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>University of Mosul</strong></p>
+      <p class="muted">College of Computer Science and Mathematics</p>
+      <p class="muted">Department of Artificial Intelligence — Second Year</p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="chips">
+        <span>HTML</span><span>CSS</span><span>C++</span><span>Python</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Area of Interest</h2>
+      <p>Web Design</p>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p>Arabic · English</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Mosul, Iraq</p>
+      <p>Phone: 07733744069</p>
+      <p>Email: <a class="email" href="mailto:atharialtaie@gmail.com">atharialtaie@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Athari Hussein Ali</footer>
+</body>
+</html>
